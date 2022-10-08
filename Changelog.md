@@ -7,6 +7,7 @@ Tradecraft Modules
 * SvcList - Lists services
 * SchList - Lists scheduled tasks 
 * ProcList - lists running processes
+* IpConfig - lists network interfaces
 * WMIQuery - runs arbitrary WMI queries
 * CredCheck - attempts to validate domain credentials
 
