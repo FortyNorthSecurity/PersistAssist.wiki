@@ -10,23 +10,6 @@ Persist Methods
 * GenericRegAdd - adds an arbitrary registry key
 * RunKeys - deploys a registry run key
 
-Payload Module
+Payload Modules
 * PopCalc - PoC payload to test persistence, pops calc (C#)
 * HelloWorld - runs a hello world script (C#)
-
-## v0.2 - Telescope (TBR)
-
-Tradecraft Modules
-* SvcList - Lists services
-* SchList - Lists scheduled tasks 
-* ProcList - lists running processes
-* IpConfig - lists network interfaces
-* WMIQuery - runs arbitrary WMI queries
-* CredCheck - attempts to validate domain credentials
-
-Persist Methods
-* registerEventFilter - registers WMI event filter
-* registerActiveScriptEventConsumer - registers WMI ActiveScriptEventConsumer
-* registerCommandLineEventConsumer - registers WMI CommandLineEventConsumer
-* registerIntervalTimerInstruction - registers WMI IntervalTimerInstruction
-* registerFilterToConsumerBinding - registers WMI FilterToConsumerBinding
