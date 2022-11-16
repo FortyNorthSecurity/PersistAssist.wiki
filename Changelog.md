@@ -39,3 +39,8 @@ Initial Release
 * SvcList - lists services
 * NetList - ipconfig
 * Compile - compiles C# payloads to exe
+
+### QoL
+* Payloads moved to `/Modules/Payloads`
+* Payload modules now have requiresAdmin variable, allows for easy identifying modules requiring admin permissions to be set
+* added `-lm` flag for easier navigation
